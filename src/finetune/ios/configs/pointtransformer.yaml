@@ -1,0 +1,50 @@
+run_name: pointtransformer
+seed: 42
+loglevel: INFO
+wandb_on: false
+max_epochs: 100
+log_freq: 500
+patience: 15
+optimizer: adamw
+base_lr: 0.0003
+momentum: 0.9
+weight_decay: 1.0e-05
+scheduler: warmup_cosine
+warmup_epochs: 5
+loss:
+  tooth_class_loss_1: 1
+data_dir: null
+train_batch_size: 2
+val_batch_size: 1
+model_parameter:
+  input_feat: 6
+  stride:
+  - 1
+  - 4
+  - 4
+  - 4
+  - 4
+  nsample:
+  - 36
+  - 24
+  - 24
+  - 24
+  - 24
+  blocks:
+  - 2
+  - 3
+  - 4
+  - 6
+  - 3
+  block_num: 5
+  planes:
+  - 32
+  - 64
+  - 128
+  - 256
+  - 512
+grad_accum: 1
+ckpt_epochs:
+- 100
+val_bn: eval
+val_tooth_dice: true

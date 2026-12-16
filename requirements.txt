@@ -1,0 +1,18 @@
+# Python 3.10, Linux x86_64. Build the bundled PointOps extension after installation (README).
+torch==2.7.1
+torchvision==0.22.1
+numpy==1.24.4
+scipy==1.15.3
+PyYAML==6.0.3
+tqdm==4.67.3
+
+# CBCT. MONAI needs einops for Swin and nibabel for NIfTI I/O.
+monai==1.4.0
+einops==0.4.1
+nibabel==5.3.3
+SimpleITK==2.5.4
+
+# IOS
+munch==4.0.0
+scikit-learn==1.7.2
+trimesh==4.12.2

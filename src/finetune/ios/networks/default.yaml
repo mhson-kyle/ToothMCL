@@ -1,0 +1,4 @@
+multi:
+  stage: Ua
+  ftype: latent
+  combine: concat

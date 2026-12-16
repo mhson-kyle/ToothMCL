@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+.env*
+.venv/
+checkpoints/
+runs/
+wandb/
+
+# Keep local scans and case manifests out of Git.
+/data/
